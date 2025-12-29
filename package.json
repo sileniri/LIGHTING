@@ -1,0 +1,18 @@
+{
+  "name": "lighting",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "color-temperature": "^0.2.7",
+    "kelvin-to-rgb": "^1.0.2"
+  }
+}
